@@ -317,8 +317,3 @@ Se crea un servidor web con Nginx, con un grupo de seguridad propio (SSH, HTTP y
 
 Desde él, la conexión a la RDS debe fallar:
 
-```bash
-nc -vz -w 5 <ENDPOINT_RDS> 3306
-```
-
-> **Pendiente:** captura del fallo de conexión desde el servidor web.
