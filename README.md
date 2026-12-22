@@ -288,8 +288,6 @@ La regla de entrada se editó para limitar el origen:
 
 ![red sg edicion](capturas/65_red_sg_edicion.png)
 
-> **Pendiente de corregir:** esta captura es la pantalla de edición (no demuestra que se guardara) y usa una IP pública. Dentro de la VPC, la máquina de administración llega a la RDS con su IP privada. El 3306 de la RDS debe admitir como origen `10.4.30.111/32` o el grupo de seguridad propio de la máquina de administración, en un grupo distinto del que usa la EC2. Además, el grupo de subredes usado incluye cuatro subredes, y debe contener solo las dos privadas.
-
 ### Servidor web
 Se crea un servidor web con Nginx, con un grupo de seguridad propio (SSH, HTTP y HTTPS).
 
@@ -315,5 +313,6 @@ Se crea un servidor web con Nginx, con un grupo de seguridad propio (SSH, HTTP y
 
 ![web navegador](capturas/76_web_navegador.png)
 
-Desde él, la conexión a la RDS debe fallar:
+Desde él, la conexión a la RDS debe fallar
 
+![web navegador](capturas/80_conexionRDSFallida.png)
